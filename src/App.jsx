@@ -40,6 +40,32 @@ export default function App() {
     return () => window.removeEventListener('show-toast', handleShowToast);
   }, []);
 
+  // Scroll Reveal Observer
+  useEffect(() => {
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px 0px -40px 0px',
+      threshold: 0.1,
+    };
+
+    const observerCallback = (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-visible');
+          observer.unobserve(entry.target); // Animate once
+        }
+      });
+    };
+
+    const observer = new IntersectionObserver(observerCallback, observerOptions);
+    const revealElements = document.querySelectorAll('.reveal');
+    revealElements.forEach((el) => observer.observe(el));
+
+    return () => {
+      revealElements.forEach((el) => observer.unobserve(el));
+    };
+  }, []);
+
   // ScrollSpy using IntersectionObserver
   useEffect(() => {
     const sections = ['hero', 'about', 'experience', 'projects', 'education'];

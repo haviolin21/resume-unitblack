@@ -108,14 +108,14 @@ export default function Experience() {
   return (
     <section id="experience" className="experience section-padding">
       <div className="container">
-        <div className="experience-header animate-fade-in-up">
+        <div className="experience-header reveal">
           <h2 className="h2 experience-title">경력 사항</h2>
           <div className="experience-total-badge">총 경력 7년</div>
         </div>
 
         <div className="timeline">
           {experiences.map((exp, idx) => (
-            <div key={idx} className="timeline-item">
+            <div key={idx} className="timeline-item reveal" style={{ transitionDelay: `${idx * 0.1}s` }}>
               <div className="timeline-node"></div>
               <div className="glass-panel timeline-content">
                 <div className="timeline-info">

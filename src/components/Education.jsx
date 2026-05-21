@@ -29,14 +29,14 @@ export default function Education() {
   return (
     <section id="education" className="education section-padding">
       <div className="container">
-        <div className="education-header animate-fade-in-up">
+        <div className="education-header reveal">
           <h2 className="h2 education-title">교육 및 학력</h2>
           <p className="about-subtitle">지속적인 성장을 위한 학습 여정입니다.</p>
         </div>
 
         <div className="education-grid">
           {/* Academic Background Card */}
-          <div className="glass-panel edu-card school-details">
+          <div className="glass-panel edu-card school-details reveal">
             <div>
               <span className="edu-type-label edu-type-school">학력 (Academic)</span>
               <h3 className="edu-institution">상명대학교 (천안)</h3>
@@ -55,7 +55,7 @@ export default function Education() {
           </div>
 
           {/* Technical Training Card */}
-          <div className="glass-panel edu-card">
+          <div className="glass-panel edu-card reveal" style={{ transitionDelay: '0.15s' }}>
             <span className="edu-type-label edu-type-training">교육 (Training)</span>
             
             {trainingPrograms.map((prog, idx) => (

@@ -93,7 +93,7 @@ export default function Projects() {
   return (
     <section id="projects" className="projects section-padding">
       <div className="container">
-        <div className="projects-header animate-fade-in-up">
+        <div className="projects-header reveal">
           <h2 className="h2 title-main">주요 프로젝트</h2>
           <p className="about-subtitle">문제 정의 및 실행 결과, 그리고 상세한 운영 성과입니다.</p>
         </div>
@@ -103,9 +103,9 @@ export default function Projects() {
           {projects.map((proj, idx) => (
             <div 
               key={idx} 
-              className="project-card glass-panel animate-fade-in-up"
+              className="project-card glass-panel reveal"
               onClick={() => openModal(proj)}
-              style={{ animationDelay: `${idx * 0.1}s` }}
+              style={{ transitionDelay: `${idx * 0.15}s` }}
             >
               <div className="project-card-header">
                 <span className="project-card-period">{proj.period}</span>

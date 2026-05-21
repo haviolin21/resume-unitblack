@@ -70,14 +70,18 @@ export default function About() {
   return (
     <section id="about" className="about section-padding">
       <div className="container">
-        <div className="about-header animate-fade-in-up">
+        <div className="about-header reveal">
           <h2 className="h2 about-title">핵심 역량</h2>
           <p className="about-subtitle">7년간 축적된 비즈니스 운영 및 분석 역량입니다.</p>
         </div>
 
         <div className="competency-grid">
           {competencies.map((comp, idx) => (
-            <div key={idx} className="glass-panel competency-card">
+            <div 
+              key={idx} 
+              className="glass-panel competency-card reveal"
+              style={{ transitionDelay: `${idx * 0.1}s` }}
+            >
               <div className="competency-icon-wrapper">
                 {comp.icon}
               </div>
@@ -93,11 +97,11 @@ export default function About() {
 
         {/* Motivation Letter Section */}
         <div className="motivation-section">
-          <div className="about-header">
+          <div className="about-header reveal">
             <h2 className="h2 about-title">지원 동기</h2>
           </div>
           
-          <div className="glass-panel motivation-card">
+          <div className="glass-panel motivation-card reveal" style={{ transitionDelay: '0.1s' }}>
             <h3 className="motivation-title text-gradient">
               [복잡한 전문가 서비스를 IT로 혁신하는 방향에 공감했습니다]
             </h3>
