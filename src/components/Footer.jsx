@@ -18,7 +18,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="footer">
+    <footer id="contact" className="footer">
       <button 
         className="back-to-top" 
         onClick={scrollToTop}

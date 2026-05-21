@@ -144,7 +144,7 @@
   border-color: var(--text-muted);
 }
 
-.header-download-btn {
+.header-contact-btn {
   padding: 8px 16px;
   font-size: 0.9rem;
   font-weight: 700;
@@ -155,7 +155,7 @@
   transition: all var(--transition-fast);
 }
 
-.header-download-btn:hover {
+.header-contact-btn:hover {
   background-color: var(--color-primary-hover);
   transform: translateY(-1px);
   box-shadow: 0 6px 14px rgba(0, 241, 121, 0.3);

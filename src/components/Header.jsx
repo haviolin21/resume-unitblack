@@ -85,11 +85,10 @@ export default function Header({ theme, toggleTheme, activeSection }) {
           </div>
           
           <a 
-            href="/resume_yuntaek.pdf" 
-            download="이력서_하윤택.pdf" 
-            className="header-download-btn"
+            href="#contact" 
+            className="header-contact-btn"
           >
-            이력서 받기
+            제안하기
           </a>
         </div>
       </div>
