@@ -4,6 +4,7 @@
   padding: 60px 0;
   text-align: center;
   position: relative;
+  overflow: visible;
 }
 
 .footer-container {

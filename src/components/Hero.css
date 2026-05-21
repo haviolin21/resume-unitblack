@@ -5,6 +5,7 @@
   position: relative;
   overflow: hidden;
   padding-top: 100px; /* Offset for fixed header */
+  padding-bottom: 140px; /* Spacing so download button and scroll indicator do not overlap/clip */
   background: radial-gradient(circle at 80% 20%, var(--accent-soft) 0%, transparent 50%),
               radial-gradient(circle at 10% 80%, rgba(0, 241, 121, 0.05) 0%, transparent 40%);
 }
