@@ -6,6 +6,8 @@ import Experience from './components/Experience';
 import Projects from './components/Projects';
 import Education from './components/Education';
 import Footer from './components/Footer';
+import ScrollToTop from './components/ScrollToTop';
+import Toast from './components/Toast';
 import './App.css';
 
 export default function App() {
@@ -17,6 +19,7 @@ export default function App() {
   });
 
   const [activeSection, setActiveSection] = useState('hero');
+  const [toast, setToast] = useState({ message: '', isVisible: false });
 
   useEffect(() => {
     // Apply theme attribute to root html element
@@ -27,6 +30,15 @@ export default function App() {
   const toggleTheme = () => {
     setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
   };
+
+  // Listen to global toast events
+  useEffect(() => {
+    const handleShowToast = (e) => {
+      setToast({ message: e.detail.message, isVisible: true });
+    };
+    window.addEventListener('show-toast', handleShowToast);
+    return () => window.removeEventListener('show-toast', handleShowToast);
+  }, []);
 
   // ScrollSpy using IntersectionObserver
   useEffect(() => {
@@ -72,6 +84,13 @@ export default function App() {
       </main>
 
       <Footer />
+      <ScrollToTop />
+      <Toast 
+        message={toast.message} 
+        isVisible={toast.isVisible} 
+        onClose={() => setToast(prev => ({ ...prev, isVisible: false }))} 
+      />
     </div>
   );
 }
+

@@ -36,7 +36,7 @@
 .hero-tagline {
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--color-primary-text);
   text-transform: uppercase;
   letter-spacing: 0.15em;
   margin-bottom: 20px;
@@ -94,17 +94,23 @@
   padding: 12px 20px;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
-  transition: border-color var(--transition-fast);
+  cursor: pointer;
+  transition: border-color var(--transition-fast),
+              transform var(--transition-fast),
+              box-shadow var(--transition-fast);
 }
 
 .hero-info-item:hover {
   border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--color-primary-glow);
 }
 
 .hero-info-icon {
-  color: var(--color-primary);
+  color: var(--color-primary-text);
   display: flex;
 }
+
 
 .hero-cta {
   display: flex;

@@ -119,7 +119,7 @@
 }
 
 .theme-switch.dark .theme-icon.moon {
-  color: var(--color-primary); /* Brand green */
+  color: var(--color-primary-text); /* Brand green */
 }
 
 .theme-switch-thumb {

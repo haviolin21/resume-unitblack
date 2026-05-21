@@ -23,7 +23,7 @@
 
 .footer-message {
   font-size: 1.1rem;
-  color: var(--color-primary);
+  color: var(--color-primary-text);
   font-weight: 700;
   max-width: 600px;
   line-height: 1.6;

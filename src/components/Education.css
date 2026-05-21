@@ -42,7 +42,7 @@
 
 .edu-type-training {
   background-color: var(--accent-soft);
-  color: var(--color-primary);
+  color: var(--color-primary-text);
   border: 1px solid rgba(0, 241, 121, 0.2);
 }
 
@@ -93,7 +93,7 @@
   content: '▪';
   position: absolute;
   left: 0;
-  color: var(--color-primary);
+  color: var(--color-primary-text);
 }
 
 /* Specific styling for university card to balance height */
