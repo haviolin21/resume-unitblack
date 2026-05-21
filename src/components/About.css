@@ -1,0 +1,136 @@
+.about {
+  position: relative;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-title {
+  margin-bottom: 16px;
+}
+
+.about-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+.competency-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-bottom: 80px;
+}
+
+.competency-card {
+  padding: 40px;
+}
+
+.competency-icon-wrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background-color: var(--accent-soft);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  border: 1px solid rgba(0, 241, 121, 0.15);
+}
+
+.competency-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.competency-list {
+  list-style: none;
+}
+
+.competency-item {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.competency-item::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+/* Motivation Section Style */
+.motivation-section {
+  margin-top: 100px;
+}
+
+.motivation-card {
+  padding: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.motivation-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: var(--color-primary);
+}
+
+.motivation-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.motivation-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.motivation-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.motivation-highlight {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+@media (max-width: 992px) {
+  .competency-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .competency-card {
+    padding: 30px;
+  }
+
+  .motivation-card {
+    padding: 30px 20px;
+  }
+  
+  .motivation-title {
+    font-size: 1.4rem;
+  }
+}
